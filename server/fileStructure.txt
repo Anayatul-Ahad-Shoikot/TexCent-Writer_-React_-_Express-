@@ -1,0 +1,12 @@
+📦server
+ ┣ 📂node_modules
+ ┣ 📂src
+ ┃ ┣ 📂controllers
+ ┃ ┣ 📂routes
+ ┃ ┃ ┗ 📜base.route.js
+ ┃ ┣ 📜app.js
+ ┃ ┗ 📜server.js
+ ┣ 📜.env
+ ┣ 📜.gitignore
+ ┣ 📜package-lock.json
+ ┗ 📜package.json
