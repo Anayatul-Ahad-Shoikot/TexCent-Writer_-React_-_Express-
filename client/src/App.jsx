@@ -30,7 +30,7 @@ export default function App() {
   const handleConvert = async () => {
     setLoading(true);
     try {
-      const { data } = await axios.post(`http://localhost:3000/accentwriter`, { accent, mainText: text });
+      const { data } = await axios.post(`https://texcent-writer.onrender.com/accentwriter`, { accent, mainText: text });
       setResult(data.generatedText || data.error);
     } catch (e) {
       setResult(e.response?.data?.error || "Network error");
