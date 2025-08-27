@@ -4,7 +4,7 @@
 
 **TexCent Writer** is an Express.js backend application that rewrites user-provided text based on a fixed **theme**. The system uses **Google Generative AI (Gemini)** to transform each sentence to match the selected theme, optionally adding extra lines to make the text more immersive and story-like. The API is designed for simplicity, allowing clients to send text and receive theme-based enhanced versions of that text.
 
-Live Demo: ![Link](https://tex-cent-writer-react-express.vercel.app/)
+Live Demo: [Live Link](https://tex-cent-writer-react-express.vercel.app/)
 
 ## Features
 
